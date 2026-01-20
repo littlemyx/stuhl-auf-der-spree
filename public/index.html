@@ -1,89 +1,377 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Welcome to Firebase Hosting</title>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Der Stuhl auf der Spree — Ein Denkmal der Ruhe</title>
+    <meta name="description" content="Ein majestätisches Denkmal für alle, die jemals müde waren. Der legendäre Stuhl trotzt den Fluten der Spree.">
 
-    <!-- update the version number as needed -->
-    <script defer src="/__/firebase/12.8.0/firebase-app-compat.js"></script>
-    <!-- include only the Firebase features as you need -->
-    <script defer src="/__/firebase/12.8.0/firebase-auth-compat.js"></script>
-    <script defer src="/__/firebase/12.8.0/firebase-database-compat.js"></script>
-    <script defer src="/__/firebase/12.8.0/firebase-firestore-compat.js"></script>
-    <script defer src="/__/firebase/12.8.0/firebase-functions-compat.js"></script>
-    <script defer src="/__/firebase/12.8.0/firebase-messaging-compat.js"></script>
-    <script defer src="/__/firebase/12.8.0/firebase-storage-compat.js"></script>
-    <script defer src="/__/firebase/12.8.0/firebase-analytics-compat.js"></script>
-    <script defer src="/__/firebase/12.8.0/firebase-remote-config-compat.js"></script>
-    <script defer src="/__/firebase/12.8.0/firebase-performance-compat.js"></script>
-    <!-- 
-      initialize the SDK after all desired features are loaded, set useEmulator to false
-      to avoid connecting the SDK to running emulators.
-    -->
-    <script defer src="/__/firebase/init.js?useEmulator=true"></script>
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://stuhl-auf-der-spree.web.app/">
+    <meta property="og:title" content="Der Stuhl auf der Spree — Ein Denkmal der Ruhe">
+    <meta property="og:description" content="„Wer steht, wenn man sitzen kann?" Ein majestätisches Denkmal für alle, die jemals müde waren.">
+    <meta property="og:image" content="https://stuhl-auf-der-spree.web.app/stuhl.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:locale" content="de_DE">
+    <meta property="og:site_name" content="Der Stuhl auf der Spree">
 
-    <style media="screen">
-      body { background: #ECEFF1; color: rgba(0,0,0,0.87); font-family: Roboto, Helvetica, Arial, sans-serif; margin: 0; padding: 0; }
-      #message { background: white; max-width: 360px; margin: 100px auto 16px; padding: 32px 24px; border-radius: 3px; }
-      #message h2 { color: #ffa100; font-weight: bold; font-size: 16px; margin: 0 0 8px; }
-      #message h1 { font-size: 22px; font-weight: 300; color: rgba(0,0,0,0.6); margin: 0 0 16px;}
-      #message p { line-height: 140%; margin: 16px 0 24px; font-size: 14px; }
-      #message a { display: block; text-align: center; background: #039be5; text-transform: uppercase; text-decoration: none; color: white; padding: 16px; border-radius: 4px; }
-      #message, #message a { box-shadow: 0 1px 3px rgba(0,0,0,0.12), 0 1px 2px rgba(0,0,0,0.24); }
-      #load { color: rgba(0,0,0,0.4); text-align: center; font-size: 13px; }
-      @media (max-width: 600px) {
-        body, #message { margin-top: 0; background: white; box-shadow: none; }
-        body { border-top: 16px solid #ffa100; }
-      }
-    </style>
-  </head>
-  <body>
-    <div id="message">
-      <h2>Welcome</h2>
-      <h1>Firebase Hosting Setup Complete</h1>
-      <p>You're seeing this because you've successfully setup Firebase Hosting. Now it's time to go build something extraordinary!</p>
-      <a target="_blank" href="https://firebase.google.com/docs/hosting/">Open Hosting Documentation</a>
-    </div>
-    <p id="load">Firebase SDK Loading&hellip;</p>
-
-    <script>
-      document.addEventListener('DOMContentLoaded', function() {
-        const loadEl = document.querySelector('#load');
-        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
-        // // The Firebase SDK is initialized and available here!
-        //
-        // firebase.auth().onAuthStateChanged(user => { });
-        // firebase.database().ref('/path/to/ref').on('value', snapshot => { });
-        // firebase.firestore().doc('/foo/bar').get().then(() => { });
-        // firebase.functions().httpsCallable('yourFunction')().then(() => { });
-        // firebase.messaging().requestPermission().then(() => { });
-        // firebase.storage().ref('/path/to/ref').getDownloadURL().then(() => { });
-        // firebase.analytics(); // call to activate
-        // firebase.analytics().logEvent('tutorial_completed');
-        // firebase.performance(); // call to activate
-        //
-        // // 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥
-
-        try {
-          let app = firebase.app();
-          let features = [
-            'auth', 
-            'database', 
-            'firestore',
-            'functions',
-            'messaging', 
-            'storage', 
-            'analytics', 
-            'remoteConfig',
-            'performance',
-          ].filter(feature => typeof app[feature] === 'function');
-          loadEl.textContent = `Firebase SDK loaded with ${features.join(', ')}`;
-        } catch (e) {
-          console.error(e);
-          loadEl.textContent = 'Error loading the Firebase SDK, check the console.';
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://stuhl-auf-der-spree.web.app/">
+    <meta name="twitter:title" content="Der Stuhl auf der Spree — Ein Denkmal der Ruhe">
+    <meta name="twitter:description" content="„Wer steht, wenn man sitzen kann?" Ein majestätisches Denkmal für alle, die jemals müde waren.">
+    <meta name="twitter:image" content="https://stuhl-auf-der-spree.web.app/stuhl.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
         }
-      });
-    </script>
-  </body>
+
+        body {
+            font-family: 'Source Sans Pro', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+            color: #e8e8e8;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><text y=".9em" font-size="90" opacity="0.03">🪑</text></svg>');
+            background-size: 80px 80px;
+            pointer-events: none;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        .subtitle {
+            font-size: 0.9rem;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #94a3b8;
+            margin-bottom: 0.5rem;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 6vw, 4.5rem);
+            font-weight: 700;
+            background: linear-gradient(90deg, #f8fafc, #cbd5e1, #f8fafc);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            animation: shimmer 3s ease-in-out infinite;
+            margin-bottom: 0.5rem;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { background-position: 0% center; }
+            50% { background-position: 200% center; }
+        }
+
+        .tagline {
+            font-style: italic;
+            color: #64748b;
+            font-size: 1.1rem;
+        }
+
+        .monument-container {
+            position: relative;
+            margin: 2rem 0;
+            z-index: 1;
+        }
+
+        .monument-frame {
+            position: relative;
+            padding: 1.5rem;
+            background: linear-gradient(145deg, rgba(255,255,255,0.1), rgba(255,255,255,0.02));
+            border-radius: 20px;
+            border: 1px solid rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            box-shadow:
+                0 25px 50px -12px rgba(0,0,0,0.5),
+                inset 0 1px 0 rgba(255,255,255,0.1);
+        }
+
+        .monument-frame::before {
+            content: '🏛️ DENKMAL 🏛️';
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1a1a2e;
+            padding: 0.25rem 1rem;
+            font-size: 0.7rem;
+            letter-spacing: 3px;
+            color: #94a3b8;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 4px;
+        }
+
+        .monument-image {
+            max-width: 100%;
+            max-height: 50vh;
+            border-radius: 12px;
+            display: block;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+        }
+
+        .plaque {
+            max-width: 600px;
+            margin: 3rem auto 0;
+            padding: 2rem;
+            background: linear-gradient(145deg, #2a2a3e, #1f1f2e);
+            border-radius: 8px;
+            border: 2px solid #3d3d5c;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+            box-shadow:
+                inset 0 2px 4px rgba(255,255,255,0.05),
+                0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .plaque::before,
+        .plaque::after {
+            content: '⚜';
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            font-size: 1.5rem;
+            color: #4a4a6a;
+        }
+
+        .plaque::before { left: 1rem; }
+        .plaque::after { right: 1rem; }
+
+        .plaque h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.5rem;
+            color: #e2e8f0;
+            margin-bottom: 1rem;
+        }
+
+        .plaque p {
+            line-height: 1.8;
+            color: #94a3b8;
+            font-size: 1rem;
+        }
+
+        .plaque .year {
+            display: block;
+            margin-top: 1.5rem;
+            font-size: 0.9rem;
+            color: #64748b;
+            letter-spacing: 2px;
+        }
+
+        .facts {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 0 1rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        @media screen and (max-width: 600px) {
+            .facts {
+                display: flex;
+                flex-direction: column;
+                gap: 1rem;
+            }
+        }
+
+        .fact-card {
+            background: rgba(255,255,255,0.03);
+            border: 1px solid rgba(255,255,255,0.08);
+            border-radius: 12px;
+            padding: 1.5rem;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .fact-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .fact-card .icon {
+            font-size: 2rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .fact-card h3 {
+            font-size: 1rem;
+            color: #e2e8f0;
+            margin-bottom: 0.5rem;
+        }
+
+        .fact-card p {
+            font-size: 0.85rem;
+            color: #64748b;
+            line-height: 1.5;
+        }
+
+        .quote {
+            max-width: 700px;
+            margin: 2rem auto;
+            padding: 2rem;
+            text-align: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .quote blockquote {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            font-style: italic;
+            color: #cbd5e1;
+            line-height: 1.6;
+        }
+
+        .quote cite {
+            display: block;
+            margin-top: 1rem;
+            font-size: 0.9rem;
+            color: #64748b;
+            font-style: normal;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            color: #475569;
+            font-size: 0.8rem;
+            position: relative;
+            z-index: 1;
+        }
+
+        footer a {
+            color: #64748b;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            color: #94a3b8;
+        }
+
+        .wave {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 150px;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="%230f3460" fill-opacity="0.3" d="M0,224L48,213.3C96,203,192,181,288,181.3C384,181,480,203,576,218.7C672,235,768,245,864,234.7C960,224,1056,192,1152,181.3C1248,171,1344,181,1392,186.7L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>');
+            background-size: cover;
+            pointer-events: none;
+            opacity: 0.5;
+        }
+
+        @media (max-width: 600px) {
+            .plaque::before,
+            .plaque::after {
+                display: none;
+            }
+
+            .plaque {
+                margin: 2rem 1rem 0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="wave"></div>
+
+    <section class="hero">
+        <header>
+            <p class="subtitle">Berlin · Spree · Ewigkeit</p>
+            <h1>Der Stuhl auf der Spree</h1>
+            <p class="tagline">„Wer steht, wenn man sitzen kann?"</p>
+        </header>
+
+        <div class="monument-container">
+            <div class="monument-frame">
+                <img src="./stuhl.png" alt="Der legendäre Stuhl auf der Spree" class="monument-image">
+            </div>
+        </div>
+
+        <div class="plaque">
+            <h2>Hier ruht der Stuhl</h2>
+            <p>
+                Errichtet zum Gedenken an alle, die jemals müde waren.<br>
+                Dieses majestätische Sitzmöbel trotzt seit Äonen den Fluten der Spree
+                und erinnert uns daran, dass wahre Größe nicht im Stehen liegt,
+                sondern im bequemen Sitzen.
+            </p>
+            <span class="year">Anno Domini MMXXV</span>
+        </div>
+
+        <div class="facts">
+            <div class="fact-card">
+                <div class="icon">🪑</div>
+                <h3>Material</h3>
+                <p>Feinster Berliner Sperrmüll, veredelt durch Zeit und Gezeiten</p>
+            </div>
+            <div class="fact-card">
+                <div class="icon">🌊</div>
+                <h3>Standort</h3>
+                <p>Strategisch platziert zwischen Hipster-Cafés und Geschichte</p>
+            </div>
+            <div class="fact-card">
+                <div class="icon">🏆</div>
+                <h3>Auszeichnungen</h3>
+                <p>Nominiert für den Goldenen Hocker 2025</p>
+            </div>
+            <div class="fact-card">
+                <div class="icon">📸</div>
+                <h3>Besucher</h3>
+                <p>Täglich bewundert von mindestens einer Ente</p>
+            </div>
+        </div>
+
+        <div class="quote">
+            <blockquote>
+                „In einer Welt voller Bänke hatte er den Mut, ein Stuhl zu sein."
+            </blockquote>
+            <cite>— Unbekannter Philosoph, vermutlich betrunken</cite>
+        </div>
+
+        <footer>
+            <p>© 2025 Förderverein zur Erhaltung aquatischer Sitzmöbel e.V.</p>
+            <p style="margin-top: 0.5rem;">
+                <a href="#">Impressum</a> · <a href="#">Datenschutz</a> · <a href="#">Spenden (PayPal: stuhl@spree.berlin)</a>
+            </p>
+        </footer>
+    </section>
+</body>
 </html>
