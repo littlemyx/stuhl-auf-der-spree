@@ -23,6 +23,11 @@
     <meta name="twitter:title" content="Der Stuhl auf der Spree — Ein Denkmal der Ruhe">
     <meta name="twitter:description" content="„Wer steht, wenn man sitzen kann?" Ein majestätisches Denkmal für alle, die jemals müde waren.">
     <meta name="twitter:image" content="https://stuhl-auf-der-spree.web.app/stuhl.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="./stuhl.png">
+    <link rel="apple-touch-icon" href="./stuhl.png">
+    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+Pro:wght@300;400;600&display=swap" rel="stylesheet">
@@ -135,6 +140,7 @@
             color: #94a3b8;
             border: 1px solid rgba(255,255,255,0.1);
             border-radius: 4px;
+            white-space: nowrap;
         }
 
         .monument-image {
@@ -144,6 +150,15 @@
             display: block;
             box-shadow: 0 10px 40px rgba(0,0,0,0.3);
             filter: grayscale(1);
+        }
+
+        .life-dates {
+            text-align: center;
+            margin-top: 1rem;
+            font-size: 0.95rem;
+            letter-spacing: 2px;
+            color: #94a3b8;
+            font-style: italic;
         }
 
         .monument-frame::after {
@@ -351,6 +366,7 @@
             <div class="monument-frame">
                 <img src="./stuhl.png" alt="Der legendäre Stuhl auf der Spree" class="monument-image">
             </div>
+            <p class="life-dates">13 Jan 2026 — 26 Jan 2026</p>
         </div>
 
         <div class="plaque">
